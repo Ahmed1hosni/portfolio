@@ -1,37 +1,124 @@
-.project.card{
-    color: blue;
-    color: brown;
-}
-h1{
-    color: rgb(17, 244, 191);
-}
-h2{
-    color: rgb(192, 186, 14);
+h1 {
+  color:antiquewhite;
 }
 
-
-
-
-h3{
-    color: rgb(89, 221, 45);
-}
-h6{
-    color: rgb(232, 20, 179);
+h2 {
+  color:antiquewhite;
 }
 
-
-#{
-    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    font-size: 29px;
-    font-weight: 700px;
-    text-align: right;
-    line-height: 0.1px;
+h3 {
+  color:antiquewhite;
 }
 
-.your-selector {
+.project-card {
+  color:antiquewhite;
+}
+
+.logo {
   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
   font-size: 29px;
   font-weight: 700;
-  text-align: right;
   line-height: 1.5;
+  text-align: left;
+}
+
+body{
+    text-align: left;
+    background-color:rgb(4, 0, 0);
+}
+.navbar{
+    text-align: left;
+}
+
+a{
+    color:antiquewhite;
+}
+button{
+    background-color: rgb(183, 174, 161);
+    color:rgb(221, 58, 8);
+}
+
+input{
+    background-color: rgb(183, 174, 161);
+    color:black;
+}
+textarea{
+    background-color: rgb(183, 174, 161);
+    color: black;
+}
+p{
+    color: antiquewhite;
+}
+
+
+ul{
+    color: antiquewhite;
+}
+
+label{
+    color: antiquewhite;
+}
+
+
+link{
+    color: blue;
+}
+
+input::placeholder{
+    color: black;
+}
+
+
+textarea::placeholder{
+    color: black;
+}
+
+hr{
+    background-color: aliceblue;
+    height: 2px;
+}
+
+
+
+.div1, .div2, .div3 {
+    width: 40px;
+    height: 40px;
+}
+.div1{
+    background-color: rgb(45, 215, 19);
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+.div2{
+    background-color: rgb(126, 46, 17);
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+.div3{
+    background-color: rgb(35, 116, 192);
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+
+.cont {
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+} 
+
+.cont > div {
+    display: flex;
+    justify-content: center; /* horizontal centering */
+    align-items: center;     /* vertical centering */
 }
